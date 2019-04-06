@@ -1,6 +1,7 @@
-- Resources on file associations:
+- Resources on file associations and similar projects:
   - https://wiki.archlinux.org/index.php/default_applications
   - https://wiki.archlinux.org/index.php/XDG_MIME_Applications
+  - https://github.com/isamert/jaro (uses a Scheme config!)
 - [xdg-utils scripts](https://cgit.freedesktop.org/xdg/xdg-utils/tree/scripts) and what we should do with them:
   - `xdg-{desktop-icon,desktop-menu,icon-resource}`: no-ops
   - `xdg-{email,mime,open}`: provide fully functional replacements
