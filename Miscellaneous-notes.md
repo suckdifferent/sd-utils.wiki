@@ -3,7 +3,7 @@
   - https://wiki.archlinux.org/index.php/XDG_MIME_Applications
   - https://github.com/isamert/jaro (uses a Scheme config!)
 - [xdg-utils scripts](https://cgit.freedesktop.org/xdg/xdg-utils/tree/scripts) and what we should do with them:
-  - `xdg-{desktop-icon,desktop-menu,icon-resource}`: no-ops as these utilities conflict with the sd philosophy of full user control and self-contained software
+  - `xdg-{desktop-icon,desktop-menu,icon-resource}`: no-ops as these utilities conflict with the sd philosophy of full user control and uninvasive applications
   - `xdg-{email,mime,open}`: provide fully functional replacements
   - `xdg-{screensaver,settings}`: TBD
 - Should implement the [GIO GAppInfo API](https://developer.gnome.org/gio/stable/GAppInfo.html) and override GLib's implementation through `LD_PRELOAD` for applications that use it (e.g. Firefox)
